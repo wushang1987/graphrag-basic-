@@ -1,0 +1,4 @@
+neo4j>=5.17.0
+openai>=1.51.0
+python-dotenv>=1.0.1
+rich>=13.7.1

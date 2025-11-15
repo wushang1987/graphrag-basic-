@@ -1,0 +1,65 @@
+{
+  "nodes": [
+    { "name": "Contoso", "type": "Company", "industry": "Robotics" },
+    { "name": "Fabrikam", "type": "Company", "industry": "AI" },
+
+    { "name": "Robotics Team", "type": "Team" },
+    { "name": "AI Research", "type": "Team" },
+
+    {
+      "name": "Ada Lovelace",
+      "type": "Person",
+      "role": "Director of Robotics"
+    },
+    { "name": "Alan Turing", "type": "Person", "role": "Head of AI" },
+
+    { "name": "Atlas", "type": "Product", "category": "Robot" },
+    { "name": "Hermes", "type": "Product", "category": "Robot" }
+  ],
+  "relationships": [
+    {
+      "source": "Contoso",
+      "source_type": "Company",
+      "target": "Robotics Team",
+      "target_type": "Team",
+      "kind": "HAS_TEAM"
+    },
+    {
+      "source": "Fabrikam",
+      "source_type": "Company",
+      "target": "AI Research",
+      "target_type": "Team",
+      "kind": "HAS_TEAM"
+    },
+
+    {
+      "source": "Ada Lovelace",
+      "source_type": "Person",
+      "target": "Robotics Team",
+      "target_type": "Team",
+      "kind": "LEADS"
+    },
+    {
+      "source": "Alan Turing",
+      "source_type": "Person",
+      "target": "AI Research",
+      "target_type": "Team",
+      "kind": "LEADS"
+    },
+
+    {
+      "source": "Robotics Team",
+      "source_type": "Team",
+      "target": "Atlas",
+      "target_type": "Product",
+      "kind": "BUILDS"
+    },
+    {
+      "source": "Robotics Team",
+      "source_type": "Team",
+      "target": "Hermes",
+      "target_type": "Product",
+      "kind": "BUILDS"
+    }
+  ]
+}
