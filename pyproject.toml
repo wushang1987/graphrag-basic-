@@ -1,0 +1,12 @@
+[project]
+name = "graphrag-basic"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "neo4j>=5.17.0",
+    "openai>=1.51.0",
+    "python-dotenv>=1.0.1",
+    "rich>=13.7.1",
+]
